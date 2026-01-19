@@ -1,0 +1,53 @@
+""" Algoritmo de operaciones con dos numeros, tarea foro
+Estudiante: Aimer Lopez 
+Exp: 2024200174 
+Descripción: Ingresar 2 números enteros, valida la entrada, 
+             y calcula Suma, Resta, Multiplicación, División y Potencia.
+"""
+
+print("Holis, bienvenidos")
+
+
+# Inicializacion de variables de entrada
+numero1 = 0
+numero2 = 0
+
+# Incializacion de variables de salida
+resultado_suma = 0
+resultado_resta = 0
+resultado_multiplicacion = 0
+resultado_division = 0.0 
+resultado_potencia = 0.0 
+
+#Entradas 
+
+numero1 = input("Ingrese el primer numero entero")
+if numero1is.digit():
+    numero1 = int(numero1)
+        if numero1<0:
+        else: print("Debes ingresar un numero entero positivo")
+
+numero2= input("Ingresa el segundo numero")
+if numero2is.digit():
+    numero2 = int(numero2)
+        if numero2<0:
+        else: print("Debes ingresar un numero entero positivo")
+
+resultado_suma = numero1 + numero2
+resultado_resta = numero1 - numero2
+resultado_multiplicacion = numero1 * numero2
+resultado_potencia = numero1 ** numero2
+
+# Salida de las variales obtenidas
+
+print(f"Suma ({numero1} + {numero2}): {resultado_suma}")
+
+print(f" Resta ({numero1} - {numero2}): {resultado_resta}")
+
+print(f" Multiplicación ({numero1} * {numero2}): {resultado_multiplicacion}")
+
+print(f" División ({numero1} / {numero2}): {resultado_division}")
+
+print(f"Potencia ({numero1} ** {numero2}): {resultado_potencia}")
+
+print("Gracias por ver mi algoritmo, los tqm, att: Aimer")
